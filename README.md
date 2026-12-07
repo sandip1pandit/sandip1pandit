@@ -43,11 +43,27 @@ A spoken-audio grammar scoring pipeline for 45–60 second clips. Combines Whisp
 
 - **Tech:** Python · PyTorch · Transformers · Whisper · wav2vec2 · MPNet · Scikit-learn
 
-### 🧠 [Datheon Forward Deployed Engineering Projects](https://github.com/sandip1pandit/Datheon_Forward_Deployed_Engineering_Internship)
+### 🧩 [Datheon Forward Deployed Engineering Internship — 4 Engineering Tasks](https://github.com/sandip1pandit/Datheon_Forward_Deployed_Engineering_Internship)
 
-A four-task engineering repository covering a legacy-data ETL pipeline, enterprise multi-tenant RAG with access controls and reranking, an autonomous tool-using field agent with human approval for write operations, and a Dockerized FastAPI microservice monitored with Prometheus.
+A four-task engineering portfolio demonstrating enterprise data ingestion, secure retrieval, tool-using agents, and production-style deployment.
+
+1. **Task 1 — Legacy Data ETL Pipeline:** Extracts PDF, CSV, and Markdown content; preserves enterprise metadata; chunks and embeds documents; stores vectors in Qdrant; supports semantic search, metadata filters, and batch ingestion.
+2. **Task 2 — Enterprise Multi-Tenant RAG:** Tenant-isolated retrieval with RBAC, query rewriting, cross-encoder reranking, citation verification, and hallucination guardrails.
+3. **Task 3 — Autonomous Field Agent:** Tool-calling workflows for inventory, product lookup, CRM lead updates, and support tickets, with human approval for write operations.
+4. **Task 4 — Dockerized AI Microservice:** FastAPI AI and ERP services orchestrated with Docker Compose, monitored by Prometheus, with health checks, metrics, and latency benchmarks.
 
 - **Tech:** Python · FastAPI · Qdrant · RAG · LLM tool calling · Docker Compose · Prometheus
+
+### 🤖 [Datheon Python, Generative AI & LangChain Internship — 4 Projects](https://github.com/sandip1pandit/Datheon_Python_-_Generative_AI_-_LangChain_Internship)
+
+A separate four-task internship repository focused on practical Python and Generative AI applications.
+
+1. **Task 1 — AI Document JSON Extractor:** Extracts structured information from PDF files using Gemini API and Pydantic.
+2. **Task 2 — AI-Powered RAG Question Answering System:** Answers questions using document-based knowledge retrieval.
+3. **Task 3 — Multi-Tool Autonomous AI Agent:** Uses calculator, file reader, and web search tools.
+4. **Task 4 — AI Chatbot:** A conversational chatbot built with Python and Streamlit.
+
+- **Tech:** Python · Gemini API · Pydantic · LangChain · RAG · LLM APIs · Streamlit · FastAPI · Vector Databases
 
 ### 📚 [RAG-Based Student Handbook Assistant](https://github.com/sandip1pandit/AI-Powered-RAG-Question-Answering-System)
 
@@ -60,12 +76,6 @@ A document-grounded question-answering application that ingests handbook PDFs, c
 An ML-based spam classification project involving data cleaning, exploratory analysis, text preprocessing, feature extraction, and comparison of 10+ classification algorithms. The Extra Trees Classifier achieved **97.68% accuracy** in the reported evaluation; the project also includes a Streamlit prediction interface.
 
 - **Tech:** Python · Scikit-learn · NLTK · Streamlit
-
-### 🤖 [Datheon Generative AI & LangChain Internship Projects](https://github.com/sandip1pandit/Datheon_Python_-_Generative_AI_-_LangChain_Internship)
-
-A collection of four internship tasks: PDF-to-JSON extraction with Gemini API and Pydantic, a document-based RAG question-answering system, a multi-tool agent with calculator/file-reader/web-search capabilities, and a Streamlit chatbot.
-
-- **Tech:** Python · Gemini API · Pydantic · LangChain · RAG · Streamlit · FastAPI
 
 ## Technical Skills
 
