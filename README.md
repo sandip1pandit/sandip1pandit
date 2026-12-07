@@ -5,9 +5,9 @@
 
 <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/d2e11f41e2ac531d099d2babf0144d8c9f88899c/profile-dashboard.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/581ae7c1efeda7a8b989ef3adc398b068c1726b8/profile-dashboard-light.svg">
-  <img src="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/581ae7c1efeda7a8b989ef3adc398b068c1726b8/profile-dashboard-light.svg" alt="Sandip Pandit's animated developer dashboard" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/d938935e19a9c2e8b0e1e7c457c34747ad11e4cb/profile-dashboard.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/86ccd657e4cd491b5cca1f3c6552bd5d58133613/profile-dashboard-light.svg">
+  <img src="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/86ccd657e4cd491b5cca1f3c6552bd5d58133613/profile-dashboard-light.svg" alt="Sandip Pandit's animated developer dashboard" width="100%">
 </picture>
 </p>
 
