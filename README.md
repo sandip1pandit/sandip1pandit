@@ -43,6 +43,20 @@ A spoken-audio grammar scoring pipeline for 45–60 second clips. Combines Whisp
 
 - **Tech:** Python · PyTorch · Transformers · Whisper · wav2vec2 · MPNet · Scikit-learn
 
+### 📚 [RAG-Based Student Handbook Assistant](https://github.com/sandip1pandit/AI-Powered-RAG-Question-Answering-System)
+
+A document-grounded question-answering application that ingests handbook PDFs, chunks text, creates Hugging Face embeddings, and retrieves relevant passages through a Redis vector store before generating answers with an LLM. Includes a Docker-based Redis setup.
+
+- **Tech:** Python · LangChain · Hugging Face · Redis · Docker
+
+### 📩 [Email/SMS Spam Classifier](https://github.com/sandip1pandit/spam_classifier)
+
+An ML-based spam classification project involving data cleaning, exploratory analysis, text preprocessing, feature extraction, and comparison of 10+ classification algorithms. The Extra Trees Classifier achieved **97.68% accuracy** in the reported evaluation; the project also includes a Streamlit prediction interface.
+
+- **Tech:** Python · Scikit-learn · NLTK · Streamlit
+
+## Internship Experience
+
 ### 🧩 [Datheon Forward Deployed Engineering Internship — 4 Engineering Tasks](https://github.com/sandip1pandit/Datheon_Forward_Deployed_Engineering_Internship)
 
 A four-task engineering portfolio demonstrating enterprise data ingestion, secure retrieval, tool-using agents, and production-style deployment.
@@ -64,18 +78,6 @@ A separate four-task internship repository focused on practical Python and Gener
 4. **Task 4 — AI Chatbot:** A conversational chatbot built with Python and Streamlit.
 
 - **Tech:** Python · Gemini API · Pydantic · LangChain · RAG · LLM APIs · Streamlit · FastAPI · Vector Databases
-
-### 📚 [RAG-Based Student Handbook Assistant](https://github.com/sandip1pandit/AI-Powered-RAG-Question-Answering-System)
-
-A document-grounded question-answering application that ingests handbook PDFs, chunks text, creates Hugging Face embeddings, and retrieves relevant passages through a Redis vector store before generating answers with an LLM. Includes a Docker-based Redis setup.
-
-- **Tech:** Python · LangChain · Hugging Face · Redis · Docker
-
-### 📩 [Email/SMS Spam Classifier](https://github.com/sandip1pandit/spam_classifier)
-
-An ML-based spam classification project involving data cleaning, exploratory analysis, text preprocessing, feature extraction, and comparison of 10+ classification algorithms. The Extra Trees Classifier achieved **97.68% accuracy** in the reported evaluation; the project also includes a Streamlit prediction interface.
-
-- **Tech:** Python · Scikit-learn · NLTK · Streamlit
 
 ## Technical Skills
 
