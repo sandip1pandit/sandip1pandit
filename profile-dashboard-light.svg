@@ -85,8 +85,12 @@
 </g>
 <path d="M592 356H1144" stroke="#9bbdcc"/>
 <text x="592" y="388" fill="#008da8" font-family="monospace" font-size="14" letter-spacing="1">TECH STACK</text>
-<g font-family="monospace" font-size="13" fill="#29475a">
-<text x="592" y="418">Python • C • SQL • JavaScript • Machine Learning</text><text x="592" y="444">Deep Learning • NLP • Scikit-learn • TensorFlow • PyTorch</text><text x="592" y="470">LangChain • LangGraph • RAG • Hugging Face • ChromaDB</text><text x="592" y="496">Flask • FastAPI • MySQL • Redis • Neo4j • Docker</text>
+<g font-family="monospace" font-size="12" fill="#29475a">
+<text x="592" y="418">Python • C • SQL • JavaScript • Git • GitHub</text>
+<text x="592" y="438">ML • DL • GenAI • NLP • Scikit-learn • TensorFlow • PyTorch</text>
+<text x="592" y="458">LangChain • LangGraph • RAG • Hugging Face • ChromaDB</text>
+<text x="592" y="478">Flask • FastAPI • MySQL • SQLAlchemy • Redis • Neo4j</text>
+<text x="592" y="498">Docker • Streamlit • OpenCV • Python Automation • RL</text>
 </g>
 <path d="M592 516H1144" stroke="#9bbdcc"/>
 <text x="592" y="536" fill="#008da8" font-family="monospace" font-size="14" letter-spacing="1">FEATURED PROJECTS</text>
