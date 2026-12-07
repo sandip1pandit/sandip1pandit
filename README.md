@@ -5,9 +5,9 @@
 
 <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/a11d42da50b2c133f96143b361f0fc5b460609e9/profile-dashboard.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/83a96e47d7cb649b6a262b7f896390aa8f60cb02/profile-dashboard-light.svg">
-  <img src="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/main/profile-dashboard-light.svg" alt="Sandip Pandit's animated developer dashboard" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/41a403dee362d818a99954762bc67d29213af22d/profile-dashboard.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/b67be36c0102be879cf511174f17f012abc147e0/profile-dashboard-light.svg">
+  <img src="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/b67be36c0102be879cf511174f17f012abc147e0/profile-dashboard-light.svg" alt="Sandip Pandit's animated developer dashboard" width="100%">
 </picture>
 </p>
 
