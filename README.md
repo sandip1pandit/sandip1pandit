@@ -92,10 +92,21 @@ An ML-based spam classification project involving data cleaning, exploratory ana
 
 Operating Systems · OOPS · DBMS · Data Structures & Algorithms · Artificial Intelligence · Web Development · Networking · Machine Learning
 
-## Certifications & Activities
-- **Databricks Accredited Generative AI Fundamentals** — Databricks Academy (November 21, 2026)
+## Certifications & Professional Learning
 
+### AI, Machine Learning & Generative AI
+- **AI/ML for Geodata Analytics** — Indian Institute of Remote Sensing (IIRS), ISRO · September 2026
+- **CS50's Introduction to Artificial Intelligence with Python** — Harvard University · November 2026
+- **Academy Accreditation: Generative AI Fundamentals** — Databricks Academy · November 2026
+- **Neo4j & Generative AI Certification** — Neo4j · November 2026
+- **Introduction to Data Science** — Cisco Networking Academy · November 2026
+- **Generative AI: From Prompts to Partnership** — LinkedIn Learning · November 2026
 
+### Job Simulations & Activities
+- **Deloitte Australia – Data Analytics Job Simulation** — Forage · November 2026
+- **National Data Science Olympiad 2026 – Certificate of Participation** — Unstop / Pinnacle Excellence Conclave · August 2026
+
+### Other Activities
 - Introduction to Machine Learning — **NPTEL**
 - One-Day Seminar on Ambient and Assistive Technology — **The Institution of Engineers (India)**
 - Internal Institute Level Hackathon 2024 — **DIATM**
