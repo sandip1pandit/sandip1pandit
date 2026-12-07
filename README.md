@@ -81,14 +81,14 @@ A separate four-task internship repository focused on practical Python and Gener
 
 ## Technical Skills
 
-| Area | Technologies |
+| Category | Technologies |
 |---|---|
-| Programming Languages | Python · C · SQL · JavaScript |
-| AI / Machine Learning | Machine Learning · Deep Learning · NLP · Scikit-learn · TensorFlow · PyTorch |
-| Generative AI | LangChain · LangGraph · RAG · Hugging Face · ChromaDB |
-| Backend & Databases | Flask · FastAPI · MySQL · SQLAlchemy · Redis · Neo4j |
-| Tools & Platforms | Git · GitHub · VS Code · Cursor · Jupyter · Docker |
-| Additional | Streamlit · OpenCV · Reinforcement Learning · Python Automation |
+| **Programming Languages** | Python · C · SQL · JavaScript |
+| **AI / Machine Learning** | Machine Learning · Deep Learning · Generative AI · NLP · Scikit-learn · TensorFlow · PyTorch |
+| **AI / LLM Frameworks** | LangChain · LangGraph · RAG · Hugging Face · ChromaDB |
+| **Backend & Databases** | Flask · FastAPI · MySQL · SQLAlchemy · Redis · Neo4j |
+| **Developer Tools** | Git · GitHub · VS Code · Cursor · Jupyter · Docker |
+| **Additional Skills** | Python Automation · Streamlit · OpenCV · Reinforcement Learning |
 
 ## Coursework
 
