@@ -103,8 +103,8 @@ Operating Systems · OOPS · DBMS · Data Structures & Algorithms · Artificial 
 - **Generative AI: From Prompts to Partnership** — LinkedIn Learning · November 2026 · [View certificate](https://www.linkedin.com/learning/certificates/383e3b3aed5164e29118f0b0a775247454c84ef5bb1306491d0d8cf351ca5029)
 
 ### Job Simulations & Activities
-- **Deloitte Australia – Data Analytics Job Simulation** — Forage · November 2026
-- **National Data Science Olympiad 2026 – Certificate of Participation** — Unstop / Pinnacle Excellence Conclave · August 2026
+- **Deloitte Australia – Data Analytics Job Simulation** — Forage · November 2026 · [View certificate](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_69a5958386615e42aba354cc_1794754757947_completion_certificate.pdf)
+- **National Data Science Olympiad 2026 – Certificate of Participation** — Unstop / Pinnacle Excellence Conclave · August 2026 · [View certificate](https://unstop.com/certificate-preview/7d2535d9-52cf-486d-bf2a-a1da102a9b91)
 
 ### Other Activities
 - Introduction to Machine Learning — **NPTEL**
