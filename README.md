@@ -15,7 +15,7 @@
 
 I'm a Computer Science and Engineering undergraduate at MAKAUT, interested in building practical solutions with Python, Machine Learning, and Generative AI. I enjoy working across the ML workflow—from data cleaning and EDA to model building and deploying interactive applications.
 
-- 🎓 **B.Tech in Computer Science & Engineering**, MAKAUT (2023–2027)
+- 🎓 **B.Tech in Computer Science & Engineering**, DIATM (2023–2027)
 - 📊 CGPA: **7.42** (up to 6th Semester)
 - 🤖 Focus areas: Machine Learning, Deep Learning, NLP, and Generative AI
 - 🧰 Building with Python, ML frameworks, LLM tools, and backend technologies
