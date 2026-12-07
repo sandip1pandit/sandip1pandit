@@ -60,9 +60,11 @@
 </g>
 <path d="M592 516H1144" stroke="#14566b"/>
 <text x="592" y="548" fill="#00e5ff" font-family="monospace" font-size="14" letter-spacing="1">FEATURED BUILDS</text>
-<g font-family="monospace" font-size="13">
-<text x="592" y="578" fill="#24e5ff">▸ Email/SMS Spam Classifier</text><text x="620" y="598" fill="#9cbac6">10+ models • Extra Trees • 97.68% accuracy</text>
-<text x="592" y="638" fill="#24e5ff">▸ AI-Powered RAG Question Answering</text><text x="620" y="658" fill="#9cbac6">PDF retrieval • Qdrant • Groq • Docker</text>
+<g font-family="monospace" font-size="12">
+<text x="592" y="578" fill="#24e5ff">▸ Predictive Maintenance System</text><text x="620" y="596" fill="#9cbac6">Random Forest • FastAPI • Streamlit • Docker</text>
+<text x="592" y="624" fill="#24e5ff">▸ Grammar Scoring Engine</text><text x="620" y="642" fill="#9cbac6">Whisper • wav2vec2 • NLP • Ensemble ML</text>
+<text x="592" y="670" fill="#24e5ff">▸ Forward Deployed Engineering</text><text x="620" y="688" fill="#9cbac6">Enterprise RAG • AI Agents • Prometheus</text>
+<text x="592" y="716" fill="#24e5ff">▸ RAG Student Handbook Assistant</text>
 </g>
 <text x="592" y="746" fill="#4d9dff" font-family="monospace" font-size="13">github.com/sandip1pandit</text>
 </svg>
