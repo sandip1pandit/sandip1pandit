@@ -144,9 +144,12 @@ Operating Systems · OOPS · DBMS · Data Structures & Algorithms · Artificial 
 
 ## 📫 Connect With Me
 
-<p>
-  💼 <a href="https://www.linkedin.com/in/sandip-pandit-6ba6272b7/">LinkedIn</a>
-  📧 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=cs2366.diatm@gmail.com">Email me</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sandip-pandit-6ba6272b7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/sandip_pandit_0212/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.facebook.com/profile.php?id=100056520093220"><img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://t.me/LGSANDIP"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=cs2366.diatm@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
