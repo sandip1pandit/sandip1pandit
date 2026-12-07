@@ -134,7 +134,7 @@ Operating Systems · OOPS · DBMS · Data Structures & Algorithms · Artificial 
 
 <p>
   💼 <a href="https://www.linkedin.com/in/sandip-pandit-6ba6272b7/">LinkedIn</a><br>
-  📧 <a href="mailto:cs2366.diatm@gmail.com">Email</a>
+  📧 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=cs2366.diatm@gmail.com">Email me</a>
 </p>
 
 ---
