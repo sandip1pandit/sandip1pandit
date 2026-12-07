@@ -112,7 +112,17 @@ Operating Systems · OOPS · DBMS · Data Structures & Algorithms · Artificial 
 - Internal Institute Level Hackathon 2024 — **DIATM**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,opencv,git,github,docker,redis,mongodb&perline=9" alt="Technology icons">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,opencv,pytorch,tensorflow,scikitlearn&perline=7" alt="Python, FastAPI, Flask, OpenCV, PyTorch, TensorFlow and scikit-learn">
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,docker,git,github,vscode&perline=7" alt="MySQL, MongoDB, Redis, Docker, Git, GitHub and VS Code">
+</p>
+<p align="center">
+  <a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"></a>
+  <a href="https://huggingface.co/"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
+  <a href="https://neo4j.com/"><img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j"></a>
+  <a href="https://streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"></a>
+  <a href="https://openai.com/"><img src="https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge&logo=openai&logoColor=white" alt="LLM APIs"></a>
 </p>
 
 ## GitHub
