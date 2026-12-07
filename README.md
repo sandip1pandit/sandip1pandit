@@ -1,13 +1,13 @@
 <!-- Profile README for @sandip1pandit -->
 
 <h1 align="center">Hi, I'm Sandip Pandit 👋</h1>
-<h3 align="center">AI/ML Learner · Generative AI Developer · Python</h3>
+<h3 align="center">AI/ML Learner · Agentic AI Developer · Python</h3>
 
 <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/41a403dee362d818a99954762bc67d29213af22d/profile-dashboard.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/b67be36c0102be879cf511174f17f012abc147e0/profile-dashboard-light.svg">
-  <img src="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/b67be36c0102be879cf511174f17f012abc147e0/profile-dashboard-light.svg" alt="Sandip Pandit's animated developer dashboard" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/d2e11f41e2ac531d099d2babf0144d8c9f88899c/profile-dashboard.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/581ae7c1efeda7a8b989ef3adc398b068c1726b8/profile-dashboard-light.svg">
+  <img src="https://raw.githubusercontent.com/sandip1pandit/sandip1pandit/581ae7c1efeda7a8b989ef3adc398b068c1726b8/profile-dashboard-light.svg" alt="Sandip Pandit's animated developer dashboard" width="100%">
 </picture>
 </p>
 
