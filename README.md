@@ -95,12 +95,12 @@ Operating Systems · OOPS · DBMS · Data Structures & Algorithms · Artificial 
 ## Certifications & Professional Learning
 
 ### AI, Machine Learning & Generative AI
-- **AI/ML for Geodata Analytics** — Indian Institute of Remote Sensing (IIRS), ISRO · September 2026
-- **CS50's Introduction to Artificial Intelligence with Python** — Harvard University · November 2026
-- **Academy Accreditation: Generative AI Fundamentals** — Databricks Academy · November 2026
-- **Neo4j & Generative AI Certification** — Neo4j · November 2026
-- **Introduction to Data Science** — Cisco Networking Academy · November 2026
-- **Generative AI: From Prompts to Partnership** — LinkedIn Learning · November 2026
+- **AI/ML for Geodata Analytics** — Indian Institute of Remote Sensing (IIRS), ISRO · September 2026 · [Verify credential](https://isrolms.iirs.gov.in/mod/customcert/verify_certificate.php?code=i6W0LssGHt&qrcode=1)
+- **CS50's Introduction to Artificial Intelligence with Python** — Harvard University · November 2026 · [View certificate](https://certificates.cs50.io/c97000a7-0917-4958-a401-c6ba69a84e96.pdf?size=letter)
+- **Academy Accreditation: Generative AI Fundamentals** — Databricks Academy · November 2026 · [Verify credential](https://credentials.databricks.com/5d466b7b-acf2-42a8-befb-02640c979a8a#acc.ANqiEbWr)
+- **Neo4j & Generative AI Certification** — Neo4j · November 2026 · [Verify credential](https://graphacademy.neo4j.com/c/1847634d-1901-4b5a-9862-a5b9684c5575)
+- **Introduction to Data Science** — Cisco Networking Academy · November 2026 · [Verify credential](https://www.credly.com/badges/b4bbe38b-42b7-4c17-81b7-4b5601ec05bd)
+- **Generative AI: From Prompts to Partnership** — LinkedIn Learning · November 2026 · [View certificate](https://www.linkedin.com/learning/certificates/383e3b3aed5164e29118f0b0a775247454c84ef5bb1306491d0d8cf351ca5029)
 
 ### Job Simulations & Activities
 - **Deloitte Australia – Data Analytics Job Simulation** — Forage · November 2026
