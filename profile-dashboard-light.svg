@@ -89,12 +89,12 @@
 <text x="592" y="418">Python • C • SQL • JavaScript • Machine Learning</text><text x="592" y="444">Deep Learning • NLP • Scikit-learn • TensorFlow • PyTorch</text><text x="592" y="470">LangChain • LangGraph • RAG • Hugging Face • ChromaDB</text><text x="592" y="496">Flask • FastAPI • MySQL • Redis • Neo4j • Docker</text>
 </g>
 <path d="M592 516H1144" stroke="#9bbdcc"/>
-<text x="592" y="536" fill="#008da8" font-family="monospace" font-size="14" letter-spacing="1">FEATURED BUILDS</text>
+<text x="592" y="536" fill="#008da8" font-family="monospace" font-size="14" letter-spacing="1">FEATURED PROJECTS</text>
 <g font-family="monospace" font-size="11">
-<text x="592" y="558" fill="#008da8">▸ Predictive Maintenance • FastAPI • Streamlit</text>
-<text x="592" y="578" fill="#008da8">▸ Grammar Scoring • Whisper • wav2vec2 • NLP</text>
-<text x="592" y="598" fill="#008da8">▸ Student Handbook RAG • Redis • Hugging Face</text>
-<text x="592" y="618" fill="#008da8">▸ Spam Classifier • Scikit-learn • Streamlit</text>
+<text x="592" y="558" fill="#008da8">▸ Predictive Maintenance • ML • FastAPI • Streamlit</text>
+<text x="592" y="578" fill="#008da8">▸ Grammar Scoring • Speech AI • Whisper • wav2vec2</text>
+<text x="592" y="598" fill="#008da8">▸ Student Handbook Assistant • RAG • Redis • Hugging Face</text>
+<text x="592" y="618" fill="#008da8">▸ Spam Detection • Scikit-learn • Streamlit</text>
 </g>
 <path d="M592 624H1144" stroke="#9bbdcc"/>
 <text x="592" y="642" fill="#1769aa" font-family="monospace" font-size="13">github.com/sandip1pandit</text>
