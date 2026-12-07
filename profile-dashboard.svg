@@ -64,7 +64,7 @@
   </ellipse>
 </g>
 <text x="76" y="580" fill="#e8fbff" font-family="monospace" font-size="26" font-weight="bold">SANDIP PANDIT</text>
-<text x="76" y="608" fill="#56dff4" font-family="monospace" font-size="15">AI / ML • GENERATIVE AI • PYTHON</text>
+<text x="76" y="608" fill="#56dff4" font-family="monospace" font-size="15">AI / ML • AGENTIC AI • PYTHON</text>
 <text x="76" y="644" fill="#21e6ff" font-family="monospace" font-size="14" font-weight="bold">Intern at CSIR-CMERI</text>
 <text x="76" y="680" fill="#8aaeba" font-family="monospace" font-size="13">LEARN. BUILD. ITERATE.</text>
 <rect x="566" y="76" width="606" height="650" rx="18" fill="#03111b" stroke="#00cce8" stroke-width="2"/>
@@ -75,8 +75,8 @@
 <text x="592" y="198" fill="#00e5ff">› Name</text><text x="770" y="198" fill="#e8f8ff">Sandip Pandit</text>
 <text x="592" y="232" fill="#00e5ff">› Role</text><text x="770" y="232" fill="#e8f8ff">AI/ML Enthusiast • Python Developer</text>
 <text x="592" y="266" fill="#00e5ff">› Education</text><text x="770" y="266" fill="#e8f8ff">B.Tech CSE • MAKAUT • 7.42</text>
-<text x="592" y="300" fill="#00e5ff">› Location</text><text x="770" y="300" fill="#e8f8ff">India</text>
-<text x="592" y="334" fill="#00e5ff">› Focus</text><text x="770" y="334" fill="#e8f8ff">Machine Learning • NLP • Generative AI</text>
+<text x="592" y="300" fill="#00e5ff">› Location</text><text x="770" y="300" fill="#e8f8ff">Durgapur, West Bengal</text>
+<text x="592" y="334" fill="#00e5ff">› Focus</text><text x="770" y="334" fill="#e8f8ff">Machine Learning • NLP • Agentic AI</text>
 </g>
 <path d="M592 356H1144" stroke="#14566b"/>
 <text x="592" y="388" fill="#00e5ff" font-family="monospace" font-size="14" letter-spacing="1">TECH STACK</text>
@@ -91,6 +91,6 @@
 <text x="592" y="598" fill="#24e5ff">▸ Student Handbook RAG • Redis • Hugging Face</text>
 <text x="592" y="618" fill="#24e5ff">▸ Spam Classifier • Scikit-learn • Streamlit</text>
 </g>
-<path d="M592 634H1144" stroke="#14566b"/>
-<text x="592" y="680" fill="#4d9dff" font-family="monospace" font-size="13">github.com/sandip1pandit</text>
+<path d="M592 660H1144" stroke="#14566b"/>
+<text x="592" y="704" fill="#4d9dff" font-family="monospace" font-size="13">github.com/sandip1pandit</text>
 </svg>
