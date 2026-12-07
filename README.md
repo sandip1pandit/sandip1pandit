@@ -29,17 +29,43 @@ I'm a Computer Science and Engineering undergraduate at MAKAUT, interested in bu
 
 ## Featured Projects
 
+### 🏭 [AI-Powered Predictive Maintenance System](https://github.com/sandip1pandit/Datheon_Predictive_Maintenance_System_for_Industrial_Rotating_Equipment)
+
+An end-to-end machine-learning application that estimates industrial machine failure risk from sensor measurements. Includes data validation, EDA, feature engineering, Random Forest classification, a FastAPI prediction service, and an interactive Streamlit dashboard. Dockerized and deployed with Render and Streamlit Community Cloud.
+
+- **Model:** Random Forest — 99% accuracy, 0.84 precision, 0.75 recall, 0.7907 F1-score on the reported test set.
+- **Live demo:** [Dashboard](https://real-predictive-maintenance-dashboard.streamlit.app/) · [API docs](https://predictive-maintenance-api-7dee.onrender.com/docs)
+- **Tech:** Python · Pandas · Scikit-learn · FastAPI · Streamlit · Docker · GitHub Actions
+
+### 🎙️ [Grammar Scoring Engine for Spoken Audio](https://github.com/sandip1pandit/Grammar-Checker-Engine-SHL-Assessment-sandippandit0112)
+
+A spoken-audio grammar scoring pipeline for 45–60 second clips. Combines Whisper transcripts, handcrafted linguistic features, GPT-2 likelihood features, MPNet text embeddings, and wav2vec2 audio embeddings. The weighted Ridge/SVR/HistGradientBoosting ensemble achieved a reported 5-fold CV RMSE of **0.6296** and Pearson correlation of **0.8616**.
+
+- **Tech:** Python · PyTorch · Transformers · Whisper · wav2vec2 · MPNet · Scikit-learn
+
+### 🧠 [Datheon Forward Deployed Engineering Projects](https://github.com/sandip1pandit/Datheon_Forward_Deployed_Engineering_Internship)
+
+A four-task engineering repository covering a legacy-data ETL pipeline, enterprise multi-tenant RAG with access controls and reranking, an autonomous tool-using field agent with human approval for write operations, and a Dockerized FastAPI microservice monitored with Prometheus.
+
+- **Tech:** Python · FastAPI · Qdrant · RAG · LLM tool calling · Docker Compose · Prometheus
+
+### 📚 [RAG-Based Student Handbook Assistant](https://github.com/sandip1pandit/AI-Powered-RAG-Question-Answering-System)
+
+A document-grounded question-answering application that ingests handbook PDFs, chunks text, creates Hugging Face embeddings, and retrieves relevant passages through a Redis vector store before generating answers with an LLM. Includes a Docker-based Redis setup.
+
+- **Tech:** Python · LangChain · Hugging Face · Redis · Docker
+
 ### 📩 [Email/SMS Spam Classifier](https://github.com/sandip1pandit/spam_classifier)
 
-An ML-based spam classification system with data cleaning, exploratory data analysis, text preprocessing, feature extraction, and model comparison. Compared **10+ classification algorithms**; the Extra Trees Classifier achieved **97.68% accuracy**. Includes an interactive Streamlit interface for real-time spam predictions.
+An ML-based spam classification project involving data cleaning, exploratory analysis, text preprocessing, feature extraction, and comparison of 10+ classification algorithms. The Extra Trees Classifier achieved **97.68% accuracy** in the reported evaluation; the project also includes a Streamlit prediction interface.
 
-**Tech:** Python · Scikit-learn · NLTK · Streamlit
+- **Tech:** Python · Scikit-learn · NLTK · Streamlit
 
-### 📚 [AI-Powered RAG Question Answering System](https://github.com/sandip1pandit/AI-Powered-RAG-Question-Answering-System)
+### 🤖 [Datheon Generative AI & LangChain Internship Projects](https://github.com/sandip1pandit/Datheon_Python_-_Generative_AI_-_LangChain_Internship)
 
-A document-grounded question-answering system for PDF files. Implements document loading, text chunking, Hugging Face embeddings, and Qdrant vector storage to retrieve relevant content and generate context-grounded answers with page references. The vector database is containerized using Docker.
+A collection of four internship tasks: PDF-to-JSON extraction with Gemini API and Pydantic, a document-based RAG question-answering system, a multi-tool agent with calculator/file-reader/web-search capabilities, and a Streamlit chatbot.
 
-**Tech:** Python · LangChain · Qdrant · Groq · Hugging Face · Docker
+- **Tech:** Python · Gemini API · Pydantic · LangChain · RAG · Streamlit · FastAPI
 
 ## Technical Skills
 
