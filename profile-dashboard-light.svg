@@ -60,11 +60,14 @@
 </g>
 <path d="M592 516H1144" stroke="#9bbdcc"/>
 <text x="592" y="548" fill="#008da8" font-family="monospace" font-size="14" letter-spacing="1">FEATURED BUILDS</text>
-<g font-family="monospace" font-size="12">
-<text x="592" y="578" fill="#008da8">▸ Predictive Maintenance System</text><text x="620" y="596" fill="#5c7180">Random Forest • FastAPI • Streamlit • Docker</text>
-<text x="592" y="624" fill="#008da8">▸ Grammar Scoring Engine</text><text x="620" y="642" fill="#5c7180">Whisper • wav2vec2 • NLP • Ensemble ML</text>
-<text x="592" y="670" fill="#008da8">▸ Forward Deployed Engineering</text><text x="620" y="688" fill="#5c7180">Enterprise RAG • AI Agents • Prometheus</text>
-<text x="592" y="716" fill="#008da8">▸ RAG Student Handbook Assistant</text>
+<g font-family="monospace" font-size="11">
+<text x="592" y="578" fill="#008da8">▸ Predictive Maintenance • FastAPI • Streamlit</text>
+<text x="592" y="602" fill="#008da8">▸ Grammar Scoring • Whisper • wav2vec2 • NLP</text>
+<text x="592" y="626" fill="#008da8">▸ FDE: ETL • Multi-Tenant RAG • Field Agent • Docker</text>
+<text x="592" y="650" fill="#008da8">▸ Datheon GenAI: PDF JSON • RAG • Agent • Chatbot</text>
+<text x="592" y="674" fill="#008da8">▸ Student Handbook RAG • Redis • Hugging Face</text>
+<text x="592" y="698" fill="#008da8">▸ Spam Classifier • Scikit-learn • Streamlit</text>
+<text x="592" y="724" fill="#5c7180">Two Datheon repositories • four tasks in each</text>
 </g>
 <text x="592" y="746" fill="#1769aa" font-family="monospace" font-size="13">github.com/sandip1pandit</text>
 </svg>
